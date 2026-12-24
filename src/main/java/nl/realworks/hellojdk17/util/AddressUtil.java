@@ -15,7 +15,7 @@ public class AddressUtil {
             CityRegion cityRegion =
                     switch (s.toLowerCase(Locale.ROOT)) {
                         case "amsterdam", "volendam", "den helder" -> CityRegion.NOORD_HOLLAND;
-                        case "roterdam", "the hague", "leiden" -> CityRegion.ZUID_HOLLAND;
+                        case "rotterdam", "roterdam", "the hague", "leiden" -> CityRegion.ZUID_HOLLAND;
                         case "utrecht" -> CityRegion.UTRECHT;
                         case "nijmegen", "renkum" -> {
                             System.out.println("The city from GELDERLAND");
